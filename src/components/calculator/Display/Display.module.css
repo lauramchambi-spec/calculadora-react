@@ -1,0 +1,23 @@
+.display {
+
+  height: 90px;
+
+  background: #111827;
+
+  border-radius: 20px;
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  padding: 20px;
+
+  font-size: 40px;
+  font-weight: bold;
+
+  overflow: hidden;
+
+  margin-bottom: 20px;
+}

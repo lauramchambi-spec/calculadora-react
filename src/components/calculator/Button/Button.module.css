@@ -1,0 +1,41 @@
+.button {
+  height: 45px;
+  width: 100%;
+
+  border: none;
+  border-radius: 14px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+
+.button:hover {
+  transform: scale(1.05);
+}
+
+
+.operator{
+
+background:#2c038c;
+color:white;
+
+}
+
+
+.equals{
+
+background:#9d0e0e;
+color:rgb(255, 255, 255);
+
+}
+
+
+.special{
+
+background:#1c1858;
+color:rgba(255, 255, 255, 0.73);
+
+}
